@@ -4,11 +4,22 @@
  */
 package gestionetudiants;
 
+import java.util.ArrayList;
 
 public class GestionEtudiants {
 
     public static void main(String[] args) {
-        Etudiant e1 = new Etudiant("Dupont", "Paul", 20);
-        e1.afficher();
+
+        ArrayList<Etudiant> etudiants = new ArrayList<>();
+
+        etudiants.add(new Etudiant("Dupont", "Paul", 20));
+        etudiants.add(new Etudiant("Martin", "Marie", 21));
+        etudiants.add(new Etudiant("Durand", "Louis", 19));
+
+        System.out.println("Liste des etudiants :");
+
+        for (Etudiant e : etudiants) {
+            e.afficher();
+        }
     }
 }
