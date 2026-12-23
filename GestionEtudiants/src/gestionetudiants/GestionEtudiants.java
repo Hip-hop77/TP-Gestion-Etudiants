@@ -4,9 +4,11 @@
  */
 package gestionetudiants;
 
+
 public class GestionEtudiants {
 
     public static void main(String[] args) {
-        System.out.println("Bienvenue dans la gestion des etudiants !");
+        Etudiant e1 = new Etudiant("Dupont", "Paul", 20);
+        e1.afficher();
     }
 }
